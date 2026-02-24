@@ -1,4 +1,4 @@
-# 🇫🇷 Mon Tuteur Français
+# 🇫🇷 Mon Tuteur Français - Claude
 
 A personal French tutor for Inspire 1 A1.2 students preparing for DELF A1, without any payments of API Keys.
 
