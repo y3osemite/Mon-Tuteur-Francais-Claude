@@ -1,6 +1,8 @@
 # 🇫🇷 Mon Tuteur Français
 
-A personal French tutor for Inspire 1 A1.2 students preparing for DELF A1.
+A personal French tutor for Inspire 1 A1.2 students preparing for DELF A1, without any payments of API Keys.
+
+**Live preview:** https://y3osemite.github.io/Mon-Tuteur-Francais-Claude/
 
 ## How to use
 This app runs directly inside Claude.ai — no installation or API key needed.
